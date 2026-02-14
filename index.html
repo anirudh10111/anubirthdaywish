@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Anu</title>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(135deg,#8e7cfb,#c3a6ff);
+  display:flex;
+  justify-content:center;
+  padding:20px;
+  color:white;
+}
+
+/* Card */
+.card{
+  width:95%;
+  max-width:420px;
+  background:rgba(255,255,255,0.2);
+  padding:20px;
+  border-radius:20px;
+  text-align:center;
+}
+
+/* Slideshow */
+
+
+/* Button */
+button{
+  padding:14px 20px;
+  border:none;
+  border-radius:25px;
+  font-size:16px;
+  cursor:pointer;
+  background:white;
+  color:#6a4bc4;
+  font-weight:bold;
+}
+
+/* Hidden Message */
+.message{
+  display:none;
+  margin-top:20px;
+  font-size:16px;
+  line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎉 Happy Birthday Anu 🎂</h1>
+<p>A special surprise is waiting for you ✨</p>
+
+
+
+<button onclick="showMessage()">Click chey Mawa 🎁</button>
+
+<!-- Message -->
+<div class="message" id="msg">
+  <h3>🎂 Hey mawa 💙</h3>
+
+  You are truly special to me mawa.<br>
+  Your friendship brings happiness 😊<br><br>
+
+  May this year give you success,
+  Ee year mandhey, Ee year elagaina job kodthunnam.
+  Happy ga undu mawa ✨<br><br>
+
+  Keep smiling always!<br><br>
+
+  🎉 Happy Birthday Mawa 🎉<br><br>
+
+  — Anirudh
+</div>
+
+</div>
+
+<script>
+
+/* Slideshow */
+
+
+/* Button Action */
+function showMessage(){
+
+  // Show text
+  document.getElementById("msg").style.display="block";
+
+  // Confetti 🎉
+  confetti({
+    particleCount:150,
+    spread:90,
+    origin:{y:0.6}
+  });
+
+  // Auto scroll down
+  document.getElementById("msg").scrollIntoView({
+    behavior:"smooth"
+  });
+}
+</script>
+
+</body>
+</html>
